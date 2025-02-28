@@ -1,0 +1,32 @@
+/* Default modal styles */
+.responsive-modal .modal-dialog {
+    max-width: 500px; /* Default width for large screens */
+    margin: 1.5rem auto;
+  }
+  
+  .responsive-modal .modal-body {
+    padding: 1.5rem;
+  }
+  
+  /* Adjust for small screens */
+  @media (max-width: 576px) {
+    .responsive-modal .modal-dialog {
+      width: 60%; /* Reduce modal width */
+      margin: 1rem auto;
+    }
+  
+    .responsive-modal .modal-body {
+      padding: 1rem; /* Reduce padding for smaller screens */
+    }
+  
+    .responsive-modal .modal-title {
+      font-size: 1.25rem; /* Smaller title size */
+    }
+  
+    .responsive-modal input,
+    .responsive-modal button {
+      font-size: 0.9rem; /* Adjust font size for form inputs and buttons */
+      padding: 0.5rem; /* Adjust padding for smaller buttons */
+    }
+  }
+  

@@ -1,0 +1,84 @@
+/* General Navbar Styling */
+.navbar-custom {
+  height: 55px;
+}
+
+.logo-img {
+  width: 26px;
+  height: 35px;
+  cursor: pointer;
+  margin-left: -6vh;
+}
+
+.brand-text {
+  margin-left: 10px;
+  font-size: 1.5rem;
+}
+
+.login-btn {
+  font-size: 0.9rem;
+  padding: 5px 10px;
+}
+
+/* Profile Icon Styling */
+.profile-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #ccc; /* Adds a subtle border */
+  margin-left: 5px; /* Adds space between text and icon */
+  object-fit: cover; /* Ensures the image fits well inside the circle */
+}
+
+/* Dropdown Styling */
+.dropdown-menu {
+  border-radius: 8px; /* Rounded corners for a professional look */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.dropdown-item {
+  font-size: 0.9rem;
+  padding: 10px 15px; /* Consistent padding for better usability */
+}
+
+.dropdown-item:hover {
+  background-color: #f0f0f0; /* Subtle hover effect */
+}
+
+/* Modal Styling */
+.modal-content img {
+  border-radius: 8px; /* Adds rounded corners to the enlarged logo */
+}
+
+/* Responsive Styling for Small Screens */
+@media (max-width: 576px) {
+  .navbar-custom {
+      margin-top: -10px;
+      margin-bottom: 10px;
+      height: 40px; /* Reduced height for small screens */
+  }
+
+  .logo-img {
+      width: 18px; /* Smaller logo size */
+      height: 25px;
+      margin-left: 2px;
+  }
+
+  .brand-text {
+      font-size: 0.8rem; /* Smaller text size */
+  }
+
+  .login-btn {
+      font-size: 0.5rem; /* Smaller button text size */
+      padding: 3px 6px; /* Adjust padding for smaller size */
+  }
+
+  .profile-icon {
+      width: 20px;
+      height: 20px;
+  }
+
+  .dropdown-menu {
+      font-size: 0.8rem; /* Adjust dropdown text size for small screens */
+  }
+}

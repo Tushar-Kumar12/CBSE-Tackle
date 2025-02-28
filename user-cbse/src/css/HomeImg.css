@@ -1,0 +1,25 @@
+/* Default styles for larger screens */
+.responsive-button {
+    font-size: 1.3vw;
+    padding: 0.5em 1em;
+    margin-right: 35px;
+    background-color: #0dfdf761;
+    border: #0dfdf761;;
+    transition: all 0.3s ease-in-out;
+}
+
+.responsive-button:hover {
+    background-color: #19e6e6;
+    color: black;
+    border: "none";
+    transform: scale(1.1);
+}
+
+/* Media query for smaller screens */
+@media (max-width: 768px) {
+    .responsive-button {
+        font-size: 1.7vw;  /* Adjust the font size */
+        padding: 0.4em 0.8em;  /* Reduce padding */
+        margin-right: 15px;
+    }
+}
